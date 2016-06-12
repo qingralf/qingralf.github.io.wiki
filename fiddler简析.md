@@ -1,6 +1,8 @@
 ## 1. fiddler的历史  
    fiddler是一款[前微软员工Eric Lawrence开发的](https://technet.microsoft.com/zh-cn/ff966510)的一款web debugger,[在2012年被Telerik公司收购](https://visualstudiomagazine.com/articles/2012/09/13/telerik-buys-fiddler.aspx).  
+   
    web调试工具的历史,是伴随浏览器的发展,从debugger指令到windbg,Visual Studio.直到Firefox浏览器插件Firebug,httpwatch工具等的发展,到现在常见浏览器都有的f12开发者工具.有时候会有浏览器调试工具推动了浏览器发展的幻觉.  
+   
    fiddler2和fiddler4区别.
 
 ## 2. fiddler功能
